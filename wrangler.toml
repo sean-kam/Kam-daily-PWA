@@ -1,0 +1,10 @@
+# Cloudflare Worker configuration for KAM Daily PWA
+# This version serves the static PWA and the /api/briefing API from one Worker.
+
+name = "kam-daily-pwa"
+main = "src/index.js"
+compatibility_date = "2025-08-01"
+
+[assets]
+directory = "."
+binding = "ASSETS"
