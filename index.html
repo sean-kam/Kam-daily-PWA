@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#101827" />
+  <title>KAM Daily</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div>
+      <p class="eyebrow">KAM Daily</p>
+      <h1>Your filtered article briefing</h1>
+      <p class="subtitle">Topic, full article link, KAM Trust Score, and an AI macro — no paid AI API required.</p>
+    </div>
+    <button id="installBtn" class="ghost hidden">Install app</button>
+  </header>
+
+  <main class="layout">
+    <section class="card settings-card">
+      <div class="section-title-row">
+        <div>
+          <p class="eyebrow">Settings</p>
+          <h2>Delivery setup</h2>
+        </div>
+        <button id="saveBtn" class="primary">Save</button>
+      </div>
+
+      <label class="field">
+        <span>Daily delivery time</span>
+        <input id="deliveryTime" type="time" value="11:00" />
+      </label>
+
+      <label class="field">
+        <span>Timezone</span>
+        <input id="timezone" type="text" value="Asia/Seoul" />
+      </label>
+
+      <label class="toggle-row">
+        <input id="notifications" type="checkbox" />
+        <span>Enable local notification reminder while app is open</span>
+      </label>
+
+      <div class="interests">
+        <h3>Interests</h3>
+        <p class="hint">Fixed categories for the MVP. You can edit weights and keywords later in <code>config.js</code>.</p>
+        <div id="interestList" class="chips"></div>
+      </div>
+
+      <div class="actions">
+        <button id="loadBtn" class="primary wide">Generate briefing now</button>
+        <button id="testNotificationBtn" class="secondary wide">Test notification</button>
+      </div>
+
+      <p id="settingsStatus" class="status"></p>
+    </section>
+
+    <section class="card briefing-card">
+      <div class="section-title-row">
+        <div>
+          <p class="eyebrow">Today</p>
+          <h2>Briefing</h2>
+        </div>
+        <span id="briefingMeta" class="pill">Not loaded yet</span>
+      </div>
+
+      <div id="currencyBox" class="currency hidden"></div>
+      <div id="briefingList" class="briefing-list empty-state">
+        Press <strong>Generate briefing now</strong> to load article topics.
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>KAM Trust Score: <strong>T = 0.5S + 0.3(b/a×10) + 0.2(a/c×10)</strong>. Nature, Science, IEEE = S 11.</p>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

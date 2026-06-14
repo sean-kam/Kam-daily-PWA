@@ -1,0 +1,9 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="512" height="512" rx="112" fill="#0B1020"/>
+  <path d="M116 152C116 132.118 132.118 116 152 116H360C379.882 116 396 132.118 396 152V360C396 379.882 379.882 396 360 396H152C132.118 396 116 379.882 116 360V152Z" fill="#111827" stroke="#7DD3FC" stroke-width="14"/>
+  <path d="M164 178H348" stroke="#7DD3FC" stroke-width="24" stroke-linecap="round"/>
+  <path d="M164 246H306" stroke="#A7F3D0" stroke-width="24" stroke-linecap="round"/>
+  <path d="M164 314H276" stroke="#F8FAFC" stroke-width="24" stroke-linecap="round"/>
+  <circle cx="348" cy="314" r="26" fill="#7DD3FC"/>
+  <text x="256" y="462" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="54" fill="#F8FAFC">KAM</text>
+</svg>
